@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit – Sistema de Gestión de Rescates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Design System – Sistema de Gestión de Rescates</h1>
+            <p>Biblioteca de componentes UI reutilizables desarrollada con CSS3 puro</p>
+        </header>
+
+        <!-- Sección: Botones -->
+        <section class="section">
+            <h2>Botones</h2>
+            <div class="component-group">
+                <button class="btn btn--primary">Botón Primario</button>
+                <button class="btn btn--secondary">Botón Secundario</button>
+                <button class="btn btn--danger">Botón de Peligro</button>
+            </div>
+        </section>
+
+        <!-- Sección: Formularios -->
+        <section class="section">
+            <h2>Campos de Formulario</h2>
+            <div class="component-group">
+                <div class="form-group">
+                    <label for="nombre">Nombre del animal</label>
+                    <input type="text" id="nombre" class="input" placeholder="Ingrese el nombre">
+                </div>
+                <div class="form-group">
+                    <label for="estado">Estado del rescate</label>
+                    <select id="estado" class="select">
+                        <option value="">Seleccione una opción</option>
+                        <option value="activo">Activo</option>
+                        <option value="cerrado">Cerrado</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Tarjetas (Cards) -->
+        <section class="section">
+            <h2>Tarjetas de Información</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Perro rescatado</h3>
+                    <span class="badge badge--high">Urgencia Alta</span>
+                    <p>Animal encontrado en la calle, requiere atención veterinaria inmediata.</p>
+                </article>
+                <article class="card">
+                    <h3>Gato rescatado</h3>
+                    <span class="badge badge--medium">Urgencia Media</span>
+                    <p>Animal con heridas leves, en observación.</p>
+                </article>
+                <article class="card">
+                    <h3>Conejo rescatado</h3>
+                    <span class="badge badge--low">Urgencia Baja</span>
+                    <p>Animal en buen estado, listo para adopción.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Alertas / Badges -->
+        <section class="section">
+            <h2>Etiquetas de Urgencia (Badges)</h2>
+            <div class="component-group">
+                <span class="badge badge--high">Alta</span>
+                <span class="badge badge--medium">Media</span>
+                <span class="badge badge--low">Baja</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
